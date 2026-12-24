@@ -1,0 +1,6 @@
+/* Só carrega quando o JavaScript está desligado */
+.palco, .barra-topo__abrir, .js-whats, .jantinha form, .mapa { display: none !important; }
+.barra-topo { position: static !important; display: block !important; background: #1b0f06; }
+.barra-topo__placa { display: none !important; }
+.navegacao { position: static !important; display: flex !important; flex-wrap: wrap; gap: 0 1.25rem; padding: .5rem 0 !important; visibility: visible !important; clip-path: none !important; }
+.fachada__acoes .botao-brasa, .comanda { display: none !important; }
